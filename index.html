@@ -3,25 +3,266 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>스파르타 상담 & 입학 신청</title>
+<title>스파르타 상담 &amp; 입학 신청</title>
 <meta name="description" content="스파르타영어수학해밀학원 입학·학습 상담 신청서입니다. 신청 후 개별 연락 드립니다.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="스파르타영어수학해밀학원">
-<meta property="og:title" content="스파르타 상담 & 입학 신청">
+<meta property="og:title" content="스파르타 상담 &amp; 입학 신청">
 <meta property="og:description" content="입학·학습 상담 신청서입니다. 신청 후 개별 연락 드립니다.">
 <meta property="og:url" content="https://sjsparta7897-dot.github.io/consult/">
 <meta property="og:image" content="https://sjsparta7897-dot.github.io/consult/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14294c">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
-<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
-html,body{margin:0;height:100%;background:#fff}
-iframe{display:block;border:0;width:100%;height:100%}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1522);--ink:light-dark(#151b26,#eef1f6);--mute:light-dark(#5e6675,#aab3c2);--red:#14294c;--redk:light-dark(#14294c,#8fb0e3);--line:light-dark(#dde2ea,#2e3747);--soft:light-dark(#f3f5f9,#18202e);--gold:#d9a521}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip}
+header{background:var(--red);color:#fff;padding:clamp(28px,5vw,56px) max(5vw,16px) clamp(56px,7vw,88px)}
+header .in,main{max-width:760px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:15px;opacity:.95}
+.brand svg{flex:none}
+h1{font-weight:900;font-size:clamp(32px,6vw,48px);line-height:1.1;margin:22px 0 10px;letter-spacing:-.02em}
+header p{margin:0;max-width:34em;opacity:.92}
+main{padding:0 max(4vw,16px) 64px;margin-top:-44px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:18px;box-shadow:0 14px 40px rgba(20,41,76,.14);padding:clamp(20px,4vw,40px)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 28px;padding:0;list-style:none}
+.steps li{font-size:13px;color:var(--mute);font-weight:500}
+.steps li::before{content:"";display:block;height:6px;border-radius:3px;background:var(--line);margin-bottom:8px}
+.steps li.on{color:var(--redk);font-weight:700}.steps li.on::before,.steps li.done::before{background:var(--redk)}
+.steps li.done{color:var(--ink)}
+h2{font-size:24px;margin:0 0 4px;line-height:1.25}
+.sub{color:var(--mute);margin:0 0 24px;font-size:15px}
+.f{margin-bottom:22px}
+label.t,.t{display:block;font-weight:700;font-size:15px;margin-bottom:8px}
+.req{color:var(--redk);margin-left:3px}
+input[type=text],input[type=tel],input[type=date],select,textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--soft);border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;min-height:48px}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus,button:focus-visible,.ch input:focus-visible+span{outline:3px solid color-mix(in srgb,var(--redk) 45%,transparent);outline-offset:1px;border-color:var(--redk)}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.ch{position:relative}
+.ch input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.ch span{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border:1.5px solid var(--line);border-radius:999px;font-size:15px;background:var(--soft);cursor:pointer}
+.ch input:checked+span{background:var(--redk);border-color:var(--redk);color:var(--bg);font-weight:700}
+.err{color:var(--redk);font-size:14px;margin-top:6px;display:none}
+.f.bad .err{display:block}.f.bad input[type=text],.f.bad input[type=tel],.f.bad select{border-color:var(--redk)}
+.agree{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:16px;font-size:14px;color:var(--mute)}
+.agree dl{margin:0;display:grid;grid-template-columns:6.5em 1fr;gap:4px 12px}
+.agree dt{font-weight:700;color:var(--ink)}.agree dd{margin:0}
+.cb{display:flex;gap:10px;align-items:center;margin-top:14px;font-weight:700;min-height:44px;cursor:pointer}
+.cb input{width:22px;height:22px;accent-color:var(--red);flex:none}
+nav{display:flex;gap:10px;justify-content:space-between;margin-top:30px}
+button{font:inherit;font-weight:700;font-size:16px;min-height:52px;border-radius:12px;padding:0 24px;cursor:pointer;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+button.go{background:var(--red);border-color:var(--red);color:#fff;flex:1;max-width:260px;margin-left:auto}
+button[hidden]{display:none}
+.sum{border-top:1px solid var(--line);margin:0;padding:0}
+.sum div{display:grid;grid-template-columns:7em 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.sum dt{color:var(--mute)}.sum dd{margin:0;font-weight:500;overflow-wrap:anywhere}
+.done-mark{width:64px;height:64px;border-radius:50%;background:var(--red);display:grid;place-items:center;margin-bottom:18px}
+.note{font-size:13px;color:var(--mute);margin-top:18px}
+.foot{text-align:center;color:var(--mute);font-size:13px;margin-top:28px}
+@media (prefers-reduced-motion:no-preference){section.pane{animation:in .25s ease}@keyframes in{from{opacity:0;transform:translateY(6px)}}}
 </style>
 </head>
 <body>
-<iframe src="https://script.google.com/macros/s/AKfycbyVrInN5dg_utzbZbh2coadNgLGWRwQNX-ANOxe_lcAFvh4HS0aZ_i7S-Z6SiP8Sue0kA/exec" title="스파르타 상담 신청서" allow="clipboard-write"></iframe>
+<header><div class="in">
+  <div class="brand">
+    스파르타영어수학해밀학원
+  </div>
+  <h1>상담 &amp; 입학 신청</h1>
+  <p>학생에게 맞는 반과 학습 계획을 함께 찾아드립니다. 신청서를 남겨 주시면 담당 선생님이 확인 후 개별로 연락드립니다.</p>
+</div></header>
+
+<main>
+<form class="card" id="form" novalidate>
+  <ol class="steps" id="steps">
+    <li>학생 정보</li><li>희망 과목</li><li>상담 일정</li><li>연락처·동의</li>
+  </ol>
+
+  <section class="pane" data-step="0">
+    <h2>학생 정보</h2>
+    <p class="sub">상담받을 학생에 대해 알려 주세요.</p>
+    <div class="f" data-req="name"><label class="t" for="name">학생 이름<span class="req">*</span></label><input type="text" id="name" autocomplete="off"><div class="err">학생 이름을 입력해 주세요.</div></div>
+    <div class="f" data-req="grade"><span class="t">학년<span class="req">*</span></span><div class="chips" id="grade"></div><div class="err">학년을 선택해 주세요.</div></div>
+    <div class="f" data-req="school"><label class="t" for="school">학교<span class="req">*</span></label><select id="school" disabled><option value="">학년을 먼저 선택해 주세요</option></select><input type="text" id="schoolEtc" placeholder="학교 이름을 입력해 주세요" hidden style="margin-top:8px"><div class="err">학교를 선택해 주세요.</div></div>
+    <div class="f"><span class="t">재원 여부</span><div class="chips" id="status"></div></div>
+  </section>
+
+  <section class="pane" data-step="1" hidden>
+    <h2>희망 과목</h2>
+    <p class="sub">상담받고 싶은 과목과 현재 학습 상황을 알려 주세요.</p>
+    <div class="f" data-req="subject"><span class="t">상담 과목<span class="req">*</span></span><div class="chips" id="subject"></div><div class="err">과목을 하나 이상 선택해 주세요.</div></div>
+    <div class="row">
+      <div class="f"><label class="t" for="engLevel">현재 영어 학습</label><select id="engLevel"><option value="">선택</option><option>학원·과외 수강 중</option><option>혼자 공부 중</option><option>쉬고 있음</option><option>처음 시작</option></select></div>
+      <div class="f"><label class="t" for="mathLevel">현재 수학 진도</label><input type="text" id="mathLevel" placeholder="예: 중2-1 개념 중"></div>
+    </div>
+    <div class="f"><span class="t">상담 목적</span><div class="chips" id="goal"></div></div>
+    <div class="f"><label class="t" for="memo">학생에 대해 미리 알려 주실 점</label><textarea id="memo" placeholder="성적, 학습 습관, 고민 등 편하게 적어 주세요."></textarea></div>
+  </section>
+
+  <section class="pane" data-step="2" hidden>
+    <h2>상담 일정</h2>
+    <p class="sub">원하시는 상담 방식과 시간을 골라 주세요. 일정은 연락드릴 때 확정합니다.</p>
+    <div class="f" data-req="method"><span class="t">상담 방식<span class="req">*</span></span><div class="chips" id="method"></div><div class="err">상담 방식을 선택해 주세요.</div></div>
+    <div class="row">
+      <div class="f"><label class="t" for="date">희망 날짜</label><input type="date" id="date"></div>
+      <div class="f"><label class="t" for="time">희망 시간대</label><select id="time"><option value="">선택</option><option>오후 2시 ~ 4시</option><option>오후 4시 ~ 6시</option><option>오후 6시 ~ 8시</option><option>오후 8시 ~ 10시</option><option>언제든 괜찮아요</option></select></div>
+    </div>
+    <div class="f"><span class="t">레벨 테스트</span><div class="chips" id="test"></div></div>
+    <div class="f"><span class="t">학원을 알게 된 경로</span><div class="chips" id="route"></div></div>
+  </section>
+
+  <section class="pane" data-step="3" hidden>
+    <h2>연락처와 동의</h2>
+    <p class="sub">상담 일정 안내를 받으실 연락처를 남겨 주세요.</p>
+    <div class="row">
+      <div class="f" data-req="parent"><label class="t" for="parent">보호자 성함<span class="req">*</span></label><input type="text" id="parent"><div class="err">보호자 성함을 입력해 주세요.</div></div>
+      <div class="f"><label class="t" for="relation">학생과의 관계</label><select id="relation"><option value="">선택</option><option>어머니</option><option>아버지</option><option>기타 보호자</option><option>학생 본인</option></select></div>
+    </div>
+    <div class="row">
+      <div class="f" data-req="phone"><label class="t" for="phone">보호자 연락처<span class="req">*</span></label><input type="tel" id="phone" inputmode="numeric" placeholder="010-0000-0000"><div class="err">연락 가능한 휴대폰 번호를 입력해 주세요.</div></div>
+      <div class="f"><label class="t" for="sphone">학생 연락처</label><input type="tel" id="sphone" inputmode="numeric" placeholder="선택 입력"></div>
+    </div>
+    <div class="f" data-req="agree">
+      <div class="agree">
+        <dl>
+          <dt>수집 항목</dt><dd>학생 이름·학교·학년, 보호자 성함·연락처, 학생 연락처(선택)</dd>
+          <dt>이용 목적</dt><dd>입학·학습 상담 일정 안내와 상담 진행</dd>
+          <dt>보유 기간</dt><dd>상담 종료 후 1년, 이후 즉시 파기</dd>
+        </dl>
+        <p style="margin:10px 0 0">동의하지 않으실 수 있으며, 이 경우 상담 신청이 어렵습니다.</p>
+      </div>
+      <label class="cb"><input type="checkbox" id="agree"> 개인정보 수집·이용에 동의합니다 <span class="req">*</span></label>
+      <div class="err">개인정보 수집·이용에 동의해 주세요.</div>
+    </div>
+  </section>
+
+  <section class="pane" data-step="4" hidden>
+    <div class="done-mark"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <h2>상담 신청이 접수되었습니다</h2>
+    <p class="sub">담당 선생님이 확인 후 남겨 주신 연락처로 연락드리겠습니다.</p>
+    <dl class="sum" id="sum"></dl>
+      </section>
+
+  <p id="sendErr" hidden style="color:var(--redk);font-size:14px">접수 중 문제가 생겼습니다. 잠시 후 다시 눌러 주세요.</p>
+  <nav>
+    <button type="button" id="prev">이전</button>
+    <button type="button" class="go" id="next">다음</button>
+  </nav>
+</form>
+<p class="foot">스파르타영어수학해밀학원</p>
+</main>
+
+<script>
+{
+const opts={
+  grade:['초5','초6','중1','중2','중3','고1','고2','고3'],
+  status:['신규 학생','재원생','형제·자매 재원'],
+  subject:['영어','수학'],
+  goal:['내신 대비','선행 학습','기초 보완','수능 대비','반 이동 상담'],
+  method:['학원 방문 상담','전화 상담'],
+  test:['함께 보고 싶어요','상담만 원해요'],
+  route:['지인 소개','블로그·검색','전단지·현수막','재원생 형제','기타']
+};
+const ENDPOINT='https://script.google.com/macros/s/AKfycbyVrInN5dg_utzbZbh2coadNgLGWRwQNX-ANOxe_lcAFvh4HS0aZ_i7S-Z6SiP8Sue0kA/exec';
+const multi={subject:1,goal:1,route:1};
+const schools={"초": ["해밀초등학교", "바른초등학교", "산울초등학교"], "중": ["해밀중학교", "산울중학교"], "고": ["캠퍼스고등학교", "해밀고등학교"]};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+for(const k in opts){
+  document.getElementById(k).innerHTML=opts[k].map((v,i)=>`<label class="ch"><input type="${multi[k]?'checkbox':'radio'}" name="${k}" id="${k}-${i}" value="${esc(v)}"><span>${esc(v)}</span></label>`).join('');
+}
+const panes=[...document.querySelectorAll('.pane')];
+const stepEls=[...document.querySelectorAll('#steps li')];
+const prev=document.getElementById('prev'),next=document.getElementById('next');
+const val=id=>document.getElementById(id).value.trim();
+const schoolName=()=>val('school')==='기타'?val('schoolEtc'):val('school');
+const picked=n=>[...document.querySelectorAll(`input[name=${n}]:checked`)].map(e=>e.value);
+const checks={
+  name:()=>val('name'),school:()=>schoolName(),grade:()=>picked('grade').length,
+  subject:()=>picked('subject').length,method:()=>picked('method').length,
+  parent:()=>val('parent'),phone:()=>/^01\d-?\d{3,4}-?\d{4}$/.test(val('phone').replace(/\s/g,'')),
+  agree:()=>document.getElementById('agree').checked
+};
+let step=0;
+function show(scroll){
+  panes.forEach((p,i)=>p.hidden=i!==step);
+  stepEls.forEach((li,i)=>{li.className=i===step?'on':i<step?'done':''});
+  prev.hidden=step===0||step===4;
+  next.hidden=step===4;
+  next.textContent=step===3?'상담 신청하기':'다음';
+  if(scroll)document.getElementById('form').scrollIntoView({block:'start',behavior:'smooth'});
+}
+function ok(){
+  let good=true,first=null;
+  panes[step].querySelectorAll('[data-req]').forEach(f=>{
+    const pass=!!checks[f.dataset.req]();
+    f.classList.toggle('bad',!pass);
+    if(!pass){good=false;first=first||f}
+  });
+  if(first)first.querySelector('input,select')?.focus();
+  return good;
+}
+function summary(){
+  const rows=[
+    ['학생',`${val('name')} · ${schoolName()} ${picked('grade').join('')}`],
+    ['과목',picked('subject').join(', ')],
+    ['상담 목적',picked('goal').join(', ')||'-'],
+    ['상담 방식',picked('method').join('')],
+    ['희망 일정',[val('date'),val('time')].filter(Boolean).join(' ')||'연락 시 조율'],
+    ['보호자',`${val('parent')} ${val('relation')?'('+val('relation')+')':''}`],
+    ['연락처',val('phone')]
+  ];
+  document.getElementById('sum').innerHTML=rows.map(([k,v])=>`<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('');
+}
+function payload(){
+  return {name:val('name'),school:schoolName(),grade:picked('grade').join(''),status:picked('status').join(''),
+    subject:picked('subject').join(', '),engLevel:val('engLevel'),mathLevel:val('mathLevel'),goal:picked('goal').join(', '),
+    memo:val('memo'),method:picked('method').join(''),date:val('date'),time:val('time'),test:picked('test').join(''),
+    route:picked('route').join(', '),parent:val('parent'),relation:val('relation'),phone:val('phone'),sphone:val('sphone'),
+    agree:document.getElementById('agree').checked};
+}
+next.addEventListener('click',()=>{
+  if(!ok())return;
+  if(step===3){
+    next.disabled=true;prev.disabled=true;next.textContent='접수 중…';
+    const fail=()=>{next.disabled=false;prev.disabled=false;next.textContent='상담 신청하기';document.getElementById('sendErr').hidden=false;};
+    fetch(ENDPOINT,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload())})
+      .then(()=>{document.getElementById('sendErr').hidden=true;summary();next.disabled=false;prev.disabled=false;step++;show(1);})
+      .catch(fail);
+    return;
+  }
+  step++;show(1);
+});
+prev.addEventListener('click',()=>{if(step>0){step--;show(1);}});
+document.getElementById('form').addEventListener('submit',e=>e.preventDefault());
+document.getElementById('form').addEventListener('input',e=>{
+  const f=e.target.closest('.f.bad');if(f&&checks[f.dataset.req]())f.classList.remove('bad');
+});
+const schSel=document.getElementById('school'),schEtc=document.getElementById('schoolEtc');
+let lvl='';
+document.getElementById('grade').addEventListener('change',()=>{
+  const g=picked('grade')[0]||'',l=g[0]||'';
+  if(l===lvl)return; lvl=l;
+  schSel.disabled=!l;
+  schSel.innerHTML='<option value="">학교를 선택해 주세요</option>'+(schools[l]||[]).map(n=>`<option>${n}</option>`).join('')+'<option value="기타">기타 (직접 입력)</option>';
+  schEtc.hidden=true;schEtc.value='';
+});
+schSel.addEventListener('change',()=>{schEtc.hidden=schSel.value!=='기타';if(!schEtc.hidden)schEtc.focus();});
+document.getElementById('phone').addEventListener('input',e=>{
+  const d=e.target.value.replace(/\D/g,'').slice(0,11);
+  e.target.value=d.length<4?d:d.length<8?d.slice(0,3)+'-'+d.slice(3):d.slice(0,3)+'-'+d.slice(3,d.length-4)+'-'+d.slice(-4);
+});
+const t=new Date();document.getElementById('date').min=`${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,'0')}-${String(t.getDate()).padStart(2,'0')}`;
+show();
+}
+</script>
 </body>
 </html>
