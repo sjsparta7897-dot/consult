@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>해밀 입학 상담 신청</title>
+<meta name="description" content="해밀스파르타수학학원·해밀카이젠학원 입학 상담 신청서입니다. 임채호 원장이 직접 연락드립니다.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="해밀스파르타수학학원 · 해밀카이젠학원">
+<meta property="og:title" content="해밀 입학 상담 신청">
+<meta property="og:description" content="입학 상담 신청서입니다. 임채호 원장이 직접 연락드립니다.">
+<meta property="og:url" content="https://sjsparta7897-dot.github.io/consult/hamil/">
+<meta property="og:image" content="https://sjsparta7897-dot.github.io/consult/hamil/og-pastel.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FBF6EC">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#fff,#221f1c);--ink:light-dark(#141210,#f1ede7);--mute:light-dark(#6a645c,#a8a197);--line:light-dark(#d6d1c9,#3a3531);--acc:#c8371e;--acc2:light-dark(#fbe9e5,#3a1d17)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+header{background:var(--ink);color:var(--bg)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding-block:14px;gap:12px}
+.logo{font-weight:900;letter-spacing:-.02em}
+nav a{color:inherit;text-decoration:none;font-size:14px;padding:10px 12px;border-radius:8px;opacity:.75}
+nav a.on{opacity:1;background:color-mix(in srgb,var(--bg) 16%,transparent)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:40px;padding-block:44px 64px;align-items:start}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr);gap:24px;padding-top:28px}}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.1;margin:0 0 16px;font-weight:900;letter-spacing:-.03em}
+.lead{color:var(--mute);margin:0 0 28px;max-width:34ch}
+.flow{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.flow li{display:flex;gap:14px;align-items:center;padding:12px 0;border-top:1px solid var(--line);font-size:15px}
+.flow b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--line);font-size:13px;flex:none}
+.flow li.on b{background:var(--acc);border-color:var(--acc);color:#fff}
+.flow li.done b{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.flow li.on{font-weight:700}
+.note{font-size:13px;color:var(--mute);margin-top:22px}
+.card{background:var(--panel);border-radius:18px;padding:clamp(20px,4vw,40px);box-shadow:0 1px 0 var(--line)}
+.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-bottom:28px}
+.bar i{display:block;height:100%;background:var(--acc);transition:width .3s}
+h2{font-size:24px;margin:0 0 6px;letter-spacing:-.02em}
+.sub{color:var(--mute);margin:0 0 24px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px}
+.full{grid-column:1/-1}
+@media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr)}}
+label.f{display:block;font-size:14px;font-weight:500;margin-bottom:6px}
+label.f em{color:var(--acc);font-style:normal;margin-left:2px}
+input[type=text],input[type=tel],input[type=date],select,textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--panel);border:1.5px solid var(--line);border-radius:10px;padding:11px 13px;min-height:48px}
+textarea{min-height:120px;resize:vertical}
+input:focus,select:focus,textarea:focus,button:focus-visible,.chips label:focus-within{outline:2px solid var(--acc);outline-offset:1px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1.5px solid var(--line);border-radius:999px;cursor:pointer;font-size:15px;user-select:none}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips label:has(input:checked){background:var(--acc);border-color:var(--acc);color:#fff}
+.hint{font-size:13px;color:var(--mute);margin:6px 0 0}
+.err{color:var(--acc);font-size:13px;margin-top:5px;min-height:0}
+.invalid{border-color:var(--acc)!important}
+.consent{border:1.5px solid var(--line);border-radius:12px;padding:16px;font-size:14px;color:var(--mute);max-height:170px;overflow:auto}
+.consent strong{color:var(--ink)}
+.chk{display:flex;gap:10px;align-items:center;min-height:44px;font-size:15px;cursor:pointer}
+.chk input{width:20px;height:20px;accent-color:var(--acc)}
+.review{display:grid;grid-template-columns:7em minmax(0,1fr);gap:6px 14px;font-size:15px;background:var(--acc2);border-radius:12px;padding:16px;margin-bottom:20px}
+.review dt{color:var(--mute)}.review dd{margin:0;overflow-wrap:anywhere}
+.acts{display:flex;justify-content:space-between;gap:12px;margin-top:32px}
+button{font:inherit;font-weight:700;min-height:50px;padding:0 26px;border-radius:12px;border:0;cursor:pointer}
+.prev{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.next{background:var(--acc);color:#fff;margin-left:auto}
+.next:disabled{opacity:.6;cursor:wait}
+.done{text-align:center;padding:30px 0}
+.done svg{width:72px;height:72px;margin-bottom:12px}
+[hidden]{display:none!important}
+.admin{padding-block:36px 64px}
+.list{display:grid;gap:12px}
+.item{background:var(--panel);border-radius:14px;padding:18px 20px;display:grid;gap:4px}
+.item .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-weight:700}
+.item .meta{font-size:14px;color:var(--mute)}
+.tag{display:inline-block;font-size:12px;padding:2px 9px;border-radius:999px;background:var(--acc2);color:var(--acc);margin-right:4px;font-weight:500}
+.empty{color:var(--mute);padding:40px 0}
+.sync{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin:-8px 0 24px;font-size:14px;color:var(--mute)}.sync a{color:var(--acc);font-weight:700}
+.item .st{font-size:12px;color:var(--mute);font-weight:400}
+footer{border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
+footer .wrap{padding-block:22px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><span class="logo">해밀스파르타수학학원 · 해밀카이젠학원</span></div></header>
+
+<main id="formView">
+<div class="wrap hero">
+ <section>
+  <h1>입학 상담 신청</h1>
+  <p class="lead">신청서를 남겨 주시면 임채호 원장이 직접 연락드립니다. 작성은 2~3분이면 충분합니다.</p>
+  <ol class="flow" id="flow"></ol>
+  <p class="note">상담 문의 <a href="tel:01039699674" style="color:inherit;font-weight:700">010-3969-9674</a><br>상담 가능 시간: 평일 10:00~22:00, 토요일 10:00~20:00</p>
+ </section>
+ <section class="card">
+  <div class="bar"><i id="barFill"></i></div>
+  <form id="f" novalidate>
+   <fieldset data-step="0" style="border:0;padding:0;margin:0">
+    <h2>학생 정보</h2><p class="sub">상담받을 학생의 기본 정보를 입력해 주세요.</p>
+    <div class="grid">
+     <div><label class="f" for="sName">학생 이름<em>*</em></label><input type="text" id="sName" required autocomplete="off"></div>
+     <div><label class="f" for="sPhone">학생 연락처</label><input type="tel" id="sPhone" inputmode="numeric" placeholder="010-0000-0000"></div>
+     <div class="full"><label class="f" for="sSchool">재학 학교<em>*</em></label><input type="text" id="sSchool" required placeholder="예: 해밀초등학교"></div>
+     <div class="full"><span class="f" style="display:block;font-size:14px;font-weight:500;margin-bottom:6px">학년<em style="color:var(--acc);font-style:normal">*</em></span>
+      <div class="chips" id="grade" data-req="radio"></div></div>
+     <div class="full"><span style="display:block;font-size:14px;font-weight:500;margin-bottom:6px">계열 (고등학생)</span>
+      <div class="chips" id="track"></div></div>
+    </div>
+   </fieldset>
+   <fieldset data-step="1" style="border:0;padding:0;margin:0" hidden>
+    <h2>상담 내용</h2><p class="sub">관심 과목과 궁금한 점을 알려 주세요.</p>
+    <div class="grid">
+     <div class="full"><span style="display:block;font-size:14px;font-weight:500;margin-bottom:6px">상담 내용<em style="color:var(--acc);font-style:normal">*</em> (복수 선택 가능)</span><div class="chips" id="type" data-req="checkbox"></div></div>
+     <div class="full"><span style="display:block;font-size:14px;font-weight:500;margin-bottom:6px">관심 과목 (복수 선택 가능, 과목 상담을 고르면 필수)</span><div class="chips" id="subj" data-req="checkbox"></div></div>
+     <div class="full"><label class="f" for="level">최근 성적 (내신 등급 또는 점수대)</label><p class="hint" style="margin:-2px 0 8px" id="levelHint">내신 성적이 없으면 비워 두셔도 됩니다.</p><input type="text" id="level" placeholder="예: 수학 2등급, 영어 80점대" aria-describedby="levelHint"></div>
+     <div class="full"><label class="f" for="source">알게 된 경로</label><select id="source"><option value="">선택 안 함</option><option>지인 소개</option><option>재원생 형제·자매</option><option>인터넷 검색</option><option>블로그·카페</option><option>현수막·전단</option><option>기타</option></select></div>
+     <div class="full"><label class="f" for="memo">상담 시 궁금한 점</label><textarea id="memo" placeholder="학생의 현재 학습 상황, 고민, 목표 등을 자유롭게 적어 주세요."></textarea></div>
+    </div>
+   </fieldset>
+   <fieldset data-step="2" style="border:0;padding:0;margin:0" hidden>
+    <h2>연락처 및 희망 일정</h2><p class="sub">상담 일정 조율을 위해 연락드릴 정보입니다.</p>
+    <div class="grid">
+     <div><label class="f" for="rel">신청자 (학생과의 관계)<em>*</em></label><select id="rel" required><option value="">선택</option><option>어머니</option><option>아버지</option><option>학생 본인</option><option>기타 보호자</option></select></div>
+     <div><label class="f" for="phone">학부모 연락처<em>*</em></label><input type="tel" id="phone" required inputmode="numeric" placeholder="010-0000-0000"></div>
+     <div class="full"><span style="display:block;font-size:14px;font-weight:500;margin-bottom:6px">희망 상담 방식<em style="color:var(--acc);font-style:normal">*</em></span><div class="chips" id="how" data-req="radio"></div></div>
+     <div><label class="f" for="date">희망 날짜</label><input type="date" id="date"></div>
+     <div><label class="f" for="time">희망 시간대</label><select id="time"><option value="">상관없음</option><option>오전 (10~12시)</option><option>오후 (14~17시)</option><option>저녁 (18~22시)</option></select></div>
+    </div>
+   </fieldset>
+   <fieldset data-step="3" style="border:0;padding:0;margin:0" hidden>
+    <h2>확인 및 동의</h2><p class="sub">입력하신 내용을 확인해 주세요.</p>
+    <dl class="review" id="review"></dl>
+    <div class="consent"><strong>개인정보 수집·이용 동의</strong><br>
+     · 수집 항목: 학생 이름, 학교, 학년, 학생 및 학부모 연락처<br>
+     · 수집 목적: 입학 및 학습 상담 안내, 일정 조율<br>
+     · 보유 기간: 상담 완료 후 1년 (요청 시 즉시 파기)<br>
+     동의를 거부할 수 있으나, 거부 시 상담 신청이 제한됩니다.</div>
+    <label class="chk"><input type="checkbox" id="agree"> 개인정보 수집·이용에 동의합니다. <em style="color:var(--acc);font-style:normal">(필수)</em></label>
+    <label class="chk"><input type="checkbox" id="mkt"> 설명회·특강 소식 문자 수신에 동의합니다. (선택)</label>
+   </fieldset>
+   <div class="err" id="err" role="alert"></div>
+   <div class="acts" id="acts"><button type="button" class="prev" id="prev">이전</button><button type="submit" class="next" id="next">다음</button></div>
+  </form>
+  <div class="done" id="done" hidden>
+   <svg viewBox="0 0 72 72"><circle cx="36" cy="36" r="34" fill="#c8371e"/><path d="M22 37l10 10 19-21" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+   <h2>신청이 접수되었습니다</h2>
+   <p class="sub" id="doneMsg">임채호 원장이 입력하신 연락처로 직접 연락드리겠습니다.</p>
+   <button type="button" class="prev" id="again">새 신청서 작성</button>
+  </div>
+ </section>
+</div>
+</main>
+
+
+
+<footer><div class="wrap">해밀스파르타수학학원 · 해밀카이젠학원 · 상담 문의 010-3969-9674</div></footer>
+<script>
+{
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const STEPS=['학생 정보','상담 내용','연락처·일정','확인 및 동의'];
+const chips={type:['과목 상담','입시 상담'],grade:['초4','초5','초6','중1','중2','중3','고1','고2','고3'],track:['문과','이과','미정'],subj:['수학','영어','과학'],how:['전화 상담','방문 상담']};
+for(const [k,opts] of Object.entries(chips)){
+ const multi=k==='subj'||k==='type';
+ $(k).innerHTML=opts.map((o,i)=>`<label><input type="${multi?'checkbox':'radio'}" name="${k}" id="${k}${i}" value="${o}">${o}</label>`).join('');
+}
+const fields=['sName','sSchool','level','source','memo','rel','phone','sPhone','date','time','agree','mkt'];
+let step=0,busy=false;
+const pick=k=>[...document.querySelectorAll(`input[name=${k}]:checked`)].map(e=>e.value);
+function collect(){
+ const d={};for(const f of fields){const e=$(f);d[f]=e.type==='checkbox'?e.checked:e.value.trim()}
+ for(const k in chips)d[k]=k==='subj'?pick(k):k==='type'?pick(k).join(', '):(pick(k)[0]||'');
+ return d;
+}
+function restore(d){
+ for(const f of fields){if(!(f in d))continue;const e=$(f);e.type==='checkbox'?e.checked=!!d[f]:e.value=d[f]}
+ for(const k in chips){const v=k==='type'?String(d[k]||'').split(', '):[].concat(d[k]||[]);document.querySelectorAll(`input[name=${k}]`).forEach(e=>e.checked=v.includes(e.value))}
+}
+function render(){
+ document.querySelectorAll('fieldset').forEach(fs=>fs.hidden=+fs.dataset.step!==step);
+ $('flow').innerHTML=STEPS.map((s,i)=>`<li class="${i<step?'done':i===step?'on':''}"><b>${i<step?'✓':i+1}</b>${s}</li>`).join('');
+ $('barFill').style.width=((step+1)/STEPS.length*100)+'%';
+ $('prev').style.visibility=step?'visible':'hidden';
+ $('next').textContent=step===STEPS.length-1?'신청하기':'다음';
+ $('err').textContent='';
+ if(step===3)review();
+}
+function review(){
+ const d=collect();
+ const rows=[['학생',`${d.sName} (${d.sSchool}, ${d.grade}${d.track?' · '+d.track:''})`],['상담 유형',d.type],['관심 과목',d.subj.join(', ')||'없음'],['신청자',d.rel],['학생 연락처',d.sPhone||'없음'],['학부모 연락처',d.phone],['상담 방식',d.how],['희망 일정',[d.date,d.time].filter(Boolean).join(' ')||'상관없음']];
+ if(d.memo)rows.push(['문의 내용',d.memo]);
+ if(d.level)rows.splice(3,0,['최근 성적',d.level]);
+ $('review').innerHTML=rows.map(([a,b])=>`<dt>${a}</dt><dd>${esc(b)}</dd>`).join('');
+}
+function validate(){
+ const fs=document.querySelector(`fieldset[data-step="${step}"]`);let msg='';
+ fs.querySelectorAll('.invalid').forEach(e=>e.classList.remove('invalid'));
+ for(const e of fs.querySelectorAll('[required]'))if(!e.value.trim()){e.classList.add('invalid');msg||=`${e.labels[0].textContent.replace('*','')} 항목을 입력해 주세요.`}
+ for(const c of fs.querySelectorAll('[data-req]'))if(!c.querySelector('input:checked')&&!(c.id==='subj'&&!pick('type').includes('과목 상담'))){msg||=`${c.previousElementSibling.textContent.replace(/\s*[*(].*$/,'')} 항목을 선택해 주세요.`}
+ if(step===2&&$('phone').value&&!/^0\d{1,2}-?\d{3,4}-?\d{4}$/.test($('phone').value.trim())){$('phone').classList.add('invalid');msg||='연락처 형식을 확인해 주세요.'}
+ if(step===3&&!$('agree').checked)msg='개인정보 수집·이용에 동의해 주세요.';
+ $('err').textContent=msg;return !msg;
+}
+for(const id of ['phone','sPhone'])$(id).addEventListener('input',e=>{const n=e.target.value.replace(/\D/g,'').slice(0,11);e.target.value=n.length<4?n:n.length<8?n.slice(0,3)+'-'+n.slice(3):n.slice(0,3)+'-'+n.slice(3,n.length-4)+'-'+n.slice(-4)});
+$('prev').onclick=()=>{if(step){step--;render();scrollTo({top:0,behavior:'smooth'})}};
+const ENDPOINT='https://script.google.com/macros/s/AKfycbwncipzEu3yXiEriQ30EPYJpERdx8zIQf8XPPiRODFyVMlQuUFkgEoxiT6C7Y4eIdY/exec';
+const payload=d=>({sName:d.sName,sSchool:d.sSchool,grade:d.grade,track:d.track,type:d.type,subj:d.subj.join(', '),level:d.level,source:d.source,
+ rel:d.rel,phone:d.phone,sPhone:d.sPhone,how:d.how,date:d.date,time:d.time,memo:d.memo,mkt:d.mkt,agree:d.agree});
+$('f').addEventListener('submit',async e=>{
+ e.preventDefault();if(busy||!validate())return;
+ if(step<3){step++;render();scrollTo({top:0,behavior:'smooth'});return}
+ busy=true;$('next').disabled=true;$('next').textContent='접수 중…';
+ const d=collect();let ok=false;
+ try{await fetch(ENDPOINT,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload(d))});ok=true}catch(x){}
+ busy=false;$('next').disabled=false;
+ if(!ok){$('err').textContent='접수 중 문제가 생겼습니다. 인터넷 연결을 확인하고 다시 눌러 주세요.';$('next').textContent='신청하기';return}
+ $('f').hidden=true;$('done').hidden=false;$('doneMsg').textContent=`신청이 접수되었습니다. 임채호 원장이 ${d.phone}로 직접 연락드리겠습니다.`;
+ $('f').reset();step=0;render();scrollTo({top:0,behavior:'smooth'});
+});
+$('again').onclick=()=>{$('done').hidden=true;$('f').hidden=false;render()};
+render();
+}
+</script>
+</body>
+</html>
