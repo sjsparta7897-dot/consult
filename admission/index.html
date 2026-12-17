@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>해밀 입학 상담 신청</title>
-<meta name="description" content="해밀스파르타수학학원·해밀카이젠학원 입학 상담 신청서입니다. 신청 후 개별 연락 드립니다.">
+<meta name="description" content="해밀스파르타수학학원·해밀카이젠학원 입학 상담 신청서입니다. 임채호 원장이 직접 연락드립니다.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="해밀스파르타수학학원 · 해밀카이젠학원">
 <meta property="og:title" content="해밀 입학 상담 신청">
-<meta property="og:description" content="입학 상담 신청서입니다. 신청 후 개별 연락 드립니다.">
+<meta property="og:description" content="입학 상담 신청서입니다. 임채호 원장이 직접 연락드립니다.">
 <meta property="og:url" content="https://sjsparta7897-dot.github.io/consult/admission/">
-<meta property="og:image" content="https://sjsparta7897-dot.github.io/consult/admission/og.png">
+<meta property="og:image" content="https://sjsparta7897-dot.github.io/consult/admission/og2.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -96,7 +96,7 @@ footer .wrap{padding-block:22px}
 <div class="wrap hero">
  <section>
   <h1>입학 상담 신청</h1>
-  <p class="lead">신청서를 남겨 주시면 담당 선생님이 확인 후 개별로 연락드립니다. 작성은 2~3분이면 충분합니다.</p>
+  <p class="lead">신청서를 남겨 주시면 임채호 원장이 직접 연락드립니다. 작성은 2~3분이면 충분합니다.</p>
   <ol class="flow" id="flow"></ol>
   <p class="note">상담 문의 <a href="tel:01039699674" style="color:inherit;font-weight:700">010-3969-9674</a><br>상담 가능 시간: 평일 10:00~22:00, 토요일 10:00~20:00</p>
  </section>
@@ -152,7 +152,7 @@ footer .wrap{padding-block:22px}
   <div class="done" id="done" hidden>
    <svg viewBox="0 0 72 72"><circle cx="36" cy="36" r="34" fill="#c8371e"/><path d="M22 37l10 10 19-21" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
    <h2>신청이 접수되었습니다</h2>
-   <p class="sub" id="doneMsg">담당 선생님이 확인 후 입력하신 연락처로 연락드리겠습니다.</p>
+   <p class="sub" id="doneMsg">임채호 원장이 입력하신 연락처로 직접 연락드리겠습니다.</p>
    <button type="button" class="prev" id="again">새 신청서 작성</button>
   </div>
  </section>
@@ -222,7 +222,7 @@ $('f').addEventListener('submit',async e=>{
  try{await fetch(ENDPOINT,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload(d))});ok=true}catch(x){}
  busy=false;$('next').disabled=false;
  if(!ok){$('err').textContent='접수 중 문제가 생겼습니다. 인터넷 연결을 확인하고 다시 눌러 주세요.';$('next').textContent='신청하기';return}
- $('f').hidden=true;$('done').hidden=false;$('doneMsg').textContent=`신청이 접수되었습니다. 담당 선생님이 ${d.phone}로 연락드리겠습니다.`;
+ $('f').hidden=true;$('done').hidden=false;$('doneMsg').textContent=`신청이 접수되었습니다. 임채호 원장이 ${d.phone}로 직접 연락드리겠습니다.`;
  $('f').reset();step=0;render();scrollTo({top:0,behavior:'smooth'});
 });
 $('again').onclick=()=>{$('done').hidden=true;$('f').hidden=false;render()};
